@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { padding: 20px; max-width: 600px; margin: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Welcome to Task Manager!</h2>
+    <p>Hello <span th:text="${username}"></span>,</p>
+    <p>Thank you for registering with Task Manager. You can now:</p>
+    <ul>
+        <li>Create and manage tasks</li>
+        <li>Set priorities and due dates</li>
+        <li>Track your progress</li>
+    </ul>
+    <p>Get started by creating your first task!</p>
+    <p>Thanks,<br>Task Manager Team</p>
+</div>
+</body>
+</html>

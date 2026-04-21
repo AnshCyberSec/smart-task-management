@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Reminder</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { padding: 20px; max-width: 600px; margin: auto; }
+        .task { background: #f5f5f5; padding: 15px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Task Reminder</h2>
+    <p>Hello,</p>
+    <div class="task">
+        <h3 th:text="${taskTitle}">Task Title</h3>
+        <p>Due Date: <strong th:text="${dueDate}">Date</strong></p>
+    </div>
+    <p>Don't forget to complete this task!</p>
+    <p>Thanks,<br>Task Manager Team</p>
+</div>
+</body>
+</html>
